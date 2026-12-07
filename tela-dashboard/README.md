@@ -1,6 +1,6 @@
 # DEBITAE - planejamento financeiro pessoal
 
-Tela de **Visão geral (Dashboard)** do projeto Fintech **Debitae**, desenvolvida com HTML, CSS e Tailwind CSS.
+Tela de **Visão geral** do projeto Fintech **Debitae**, desenvolvida com HTML, CSS e Tailwind CSS.
 
 ## Como abrir
 
