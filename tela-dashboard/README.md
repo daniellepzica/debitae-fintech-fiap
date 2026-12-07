@@ -1,4 +1,4 @@
-# debitæ — Planejamento financeiro pessoal
+# DEBITAE - planejamento financeiro pessoal
 
 Tela de **Visão geral (Dashboard)** do projeto Fintech **Debitae**, desenvolvida com HTML, CSS e Tailwind CSS.
 
