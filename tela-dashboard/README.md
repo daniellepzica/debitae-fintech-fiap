@@ -19,7 +19,7 @@ img/                → imagens
 
 ## Identidade visual
 
-- Logo: "debitæ" em minúsculas, fonte Unbounded, com o "æ" em laranja
+- Logo: "debitae" em minúsculas, fonte Unbounded, com o "ae" em laranja
 - Fonte da interface: Host Grotesk
 - Cor de destaque: `#E34F19`
 
