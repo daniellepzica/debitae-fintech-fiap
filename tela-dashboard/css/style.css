@@ -1,0 +1,57 @@
+/* Estilos próprios do Debitae (complementam o Tailwind CSS) */
+
+@import url("https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap");
+
+:root {
+  --cor-destaque: #e34f19;
+  --cor-fundo: #f4f1ee;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cor-fundo);
+}
+
+/* Logo: "debitæ" com o "æ" em laranja */
+.logo {
+  letter-spacing: -0.02em;
+}
+
+.logo span {
+  color: var(--cor-destaque);
+}
+
+/* Barras de progresso das metas */
+.barra {
+  height: 0.5rem;
+  border-radius: 999px;
+  background-color: #fbe0d5;
+  overflow: hidden;
+}
+
+.barra-preenchida {
+  height: 100%;
+  border-radius: 999px;
+  background-color: var(--cor-destaque);
+}
+
+/* Gráfico de colunas (feito só com HTML e CSS) */
+.grafico-coluna {
+  border-radius: 6px 6px 0 0;
+  min-height: 4px;
+}
+
+/* Valores numéricos alinhados */
+.valor {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Espaço para a barra de navegação inferior no celular */
+@media (max-width: 1023px) {
+  main {
+    padding-bottom: 6rem;
+  }
+}

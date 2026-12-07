@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Debitae - Planejamento financeiro pessoal">
+  <title>Debitae | Visão geral</title>
+
+  <!-- CSS gerado pelo Tailwind CSS (compilado a partir de src/input.css) -->
+  <link rel="stylesheet" href="css/tailwind.css">
+  <!-- Estilos próprios do projeto -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans text-ink-900 antialiased">
+
+  <div class="flex min-h-screen">
+
+    <!-- ========== MENU LATERAL (desktop) ========== -->
+    <aside class="hidden w-64 shrink-0 flex-col border-r border-ink-300/60 bg-white px-5 py-6 lg:flex">
+      <a href="index.html" class="logo font-logo text-2xl font-bold">debit<span>æ</span></a>
+
+      <nav class="mt-10 flex flex-col gap-1" aria-label="Menu principal">
+        <a href="#" class="nav-link nav-link-active">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10h5v-6h4v6h5V10"/></svg>
+          Visão geral
+        </a>
+        <a href="#transacoes" class="nav-link">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"/></svg>
+          Transações
+        </a>
+        <a href="#gastos" class="nav-link">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3v-6m-3 6v-1M4 4h16v16H4z"/></svg>
+          Planejar gastos
+        </a>
+        <a href="#metas" class="nav-link">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+          Metas
+        </a>
+        <a href="#investimentos" class="nav-link">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>
+          Investimentos
+        </a>
+      </nav>
+
+      <div class="mt-auto rounded-2xl bg-brand-50 p-4">
+        <p class="text-sm font-semibold text-brand-700">Importe seu extrato</p>
+        <p class="mt-1 text-xs text-ink-700">Envie um arquivo CSV ou OFX e o Debitae categoriza seus gastos automaticamente.</p>
+        <a href="#" class="btn-primary mt-3 w-full">Importar extrato</a>
+      </div>
+    </aside>
+
+    <!-- ========== CONTEÚDO PRINCIPAL ========== -->
+    <main class="flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
+
+      <!-- Cabeçalho -->
+      <header class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div class="flex items-center justify-between">
+          <div>
+            <a href="index.html" class="logo font-logo text-xl font-bold lg:hidden">debit<span>æ</span></a>
+            <h1 class="mt-3 text-2xl font-bold sm:text-3xl lg:mt-0">Olá, Danielle!</h1>
+            <p class="text-sm text-ink-500">Aqui está o resumo das suas finanças em dezembro de 2026.</p>
+          </div>
+          <img src="img/avatar.svg" alt="Foto de perfil" class="h-11 w-11 rounded-full sm:hidden">
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="#" class="btn-secondary flex-1 sm:flex-none">+ Receita</a>
+          <a href="#" class="btn-primary flex-1 sm:flex-none">+ Gasto</a>
+          <img src="img/avatar.svg" alt="Foto de perfil" class="hidden h-11 w-11 rounded-full sm:block">
+        </div>
+      </header>
+
+      <!-- Cards de resumo -->
+      <section class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4" aria-label="Resumo do mês">
+        <article class="card bg-ink-900 text-white sm:col-span-2 xl:col-span-1" style="background-color:#1C1A19;">
+          <p class="text-sm font-medium text-ink-300">Saldo disponível</p>
+          <p class="valor mt-2 text-3xl font-bold">R$ 4.382,90</p>
+          <p class="mt-3 text-xs text-ink-300"><span class="font-semibold text-brand-100">+12%</span> em relação a novembro</p>
+        </article>
+
+        <article class="card">
+          <p class="card-title">Receitas do mês</p>
+          <p class="valor mt-2 text-2xl font-bold text-emerald-600">R$ 6.850,00</p>
+          <p class="mt-3 text-xs text-ink-500">2 fontes de renda</p>
+        </article>
+
+        <article class="card">
+          <p class="card-title">Gastos do mês</p>
+          <p class="valor mt-2 text-2xl font-bold text-brand-600">R$ 2.467,10</p>
+          <p class="mt-3 text-xs text-ink-500">36% da sua receita</p>
+        </article>
+
+        <article class="card" id="investimentos">
+          <p class="card-title">Investimentos</p>
+          <p class="valor mt-2 text-2xl font-bold">R$ 12.540,00</p>
+          <p class="mt-3 text-xs text-ink-500">Rendeu R$ 98,30 este mês</p>
+        </article>
+      </section>
+
+      <!-- Gastos fixos x variáveis e previsão -->
+      <section class="mt-6 grid grid-cols-1 gap-4 xl:grid-cols-3" id="gastos">
+
+        <!-- Gráfico de gastos -->
+        <article class="card xl:col-span-2">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <h2 class="text-lg font-bold">Gastos dos últimos 6 meses</h2>
+            <div class="flex gap-4 text-xs text-ink-700">
+              <span class="flex items-center gap-1.5"><span class="h-3 w-3 rounded-sm bg-ink-900"></span>Fixos</span>
+              <span class="flex items-center gap-1.5"><span class="h-3 w-3 rounded-sm bg-brand-500"></span>Variáveis</span>
+            </div>
+          </div>
+
+          <div class="mt-6 flex h-48 items-end justify-between gap-2 border-b border-ink-300 sm:gap-4">
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:62%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 sm:w-5" style="height:48%"></div>
+            </div>
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:62%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 sm:w-5" style="height:55%"></div>
+            </div>
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:64%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 sm:w-5" style="height:40%"></div>
+            </div>
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:64%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 sm:w-5" style="height:70%"></div>
+            </div>
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:66%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 sm:w-5" style="height:52%"></div>
+            </div>
+            <div class="flex h-full flex-1 items-end justify-center gap-1">
+              <div class="grafico-coluna w-3 bg-ink-900 sm:w-5" style="height:66%"></div>
+              <div class="grafico-coluna w-3 bg-brand-500 opacity-40 sm:w-5" style="height:45%"></div>
+            </div>
+          </div>
+          <div class="mt-2 flex justify-between text-xs text-ink-500">
+            <span class="flex-1 text-center">Jul</span>
+            <span class="flex-1 text-center">Ago</span>
+            <span class="flex-1 text-center">Set</span>
+            <span class="flex-1 text-center">Out</span>
+            <span class="flex-1 text-center">Nov</span>
+            <span class="flex-1 text-center font-semibold text-ink-900">Dez</span>
+          </div>
+        </article>
+
+        <!-- Previsão de gastos variáveis -->
+        <article class="card flex flex-col">
+          <h2 class="text-lg font-bold">Previsão de gastos variáveis</h2>
+          <p class="mt-1 text-sm text-ink-500">Calculada pela média dos últimos 3 meses.</p>
+
+          <p class="valor mt-5 text-3xl font-bold">R$ 1.130,00</p>
+          <p class="text-xs text-ink-500">previstos para dezembro</p>
+
+          <ul class="mt-5 space-y-3 text-sm">
+            <li class="flex items-center justify-between">
+              <span class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-brand-500"></span>Delivery</span>
+              <span class="valor font-semibold">R$ 420,00</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-brand-500"></span>Compras online</span>
+              <span class="valor font-semibold">R$ 380,00</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-brand-500"></span>Transporte</span>
+              <span class="valor font-semibold">R$ 330,00</span>
+            </li>
+          </ul>
+
+          <p class="mt-5 rounded-xl bg-brand-50 p-3 text-xs text-brand-700">
+            Você já usou <strong>58%</strong> da previsão deste mês.
+          </p>
+        </article>
+      </section>
+
+      <!-- Metas e transações -->
+      <section class="mt-6 grid grid-cols-1 gap-4 xl:grid-cols-3">
+
+        <!-- Metas financeiras -->
+        <article class="card" id="metas">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-bold">Metas financeiras</h2>
+            <a href="#" class="text-sm font-semibold text-brand-600 hover:underline">Nova meta</a>
+          </div>
+
+          <ul class="mt-5 space-y-5">
+            <li>
+              <div class="flex justify-between text-sm">
+                <span class="font-semibold">Reserva de emergência</span>
+                <span class="text-ink-500">75%</span>
+              </div>
+              <div class="barra mt-2"><div class="barra-preenchida" style="width:75%"></div></div>
+              <p class="valor mt-1 text-xs text-ink-500">R$ 9.000,00 de R$ 12.000,00</p>
+            </li>
+            <li>
+              <div class="flex justify-between text-sm">
+                <span class="font-semibold">Viagem de férias</span>
+                <span class="text-ink-500">40%</span>
+              </div>
+              <div class="barra mt-2"><div class="barra-preenchida" style="width:40%"></div></div>
+              <p class="valor mt-1 text-xs text-ink-500">R$ 2.000,00 de R$ 5.000,00</p>
+            </li>
+            <li>
+              <div class="flex justify-between text-sm">
+                <span class="font-semibold">Notebook novo</span>
+                <span class="text-ink-500">20%</span>
+              </div>
+              <div class="barra mt-2"><div class="barra-preenchida" style="width:20%"></div></div>
+              <p class="valor mt-1 text-xs text-ink-500">R$ 900,00 de R$ 4.500,00</p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Últimas transações -->
+        <article class="card xl:col-span-2" id="transacoes">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-bold">Últimas transações</h2>
+            <a href="#" class="text-sm font-semibold text-brand-600 hover:underline">Ver todas</a>
+          </div>
+
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full min-w-[520px] text-left text-sm">
+              <thead>
+                <tr class="border-b border-ink-300 text-xs uppercase tracking-wide text-ink-500">
+                  <th class="py-3 font-semibold">Descrição</th>
+                  <th class="py-3 font-semibold">Categoria</th>
+                  <th class="py-3 font-semibold">Tipo</th>
+                  <th class="py-3 font-semibold">Data</th>
+                  <th class="py-3 text-right font-semibold">Valor</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-ink-300/60">
+                <tr>
+                  <td class="py-3 font-medium">Salário</td>
+                  <td class="py-3 text-ink-700">Renda</td>
+                  <td class="py-3"><span class="badge bg-emerald-50 text-emerald-700">Receita</span></td>
+                  <td class="py-3 text-ink-500">01/12</td>
+                  <td class="valor py-3 text-right font-semibold text-emerald-600">+ R$ 5.800,00</td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium">Aluguel</td>
+                  <td class="py-3 text-ink-700">Moradia</td>
+                  <td class="py-3"><span class="badge bg-ink-100 text-ink-700">Fixo</span></td>
+                  <td class="py-3 text-ink-500">02/12</td>
+                  <td class="valor py-3 text-right font-semibold">- R$ 1.200,00</td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium">Conta de luz</td>
+                  <td class="py-3 text-ink-700">Moradia</td>
+                  <td class="py-3"><span class="badge bg-ink-100 text-ink-700">Fixo</span></td>
+                  <td class="py-3 text-ink-500">02/12</td>
+                  <td class="valor py-3 text-right font-semibold">- R$ 148,60</td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium">Pedido de delivery</td>
+                  <td class="py-3 text-ink-700">Alimentação</td>
+                  <td class="py-3"><span class="badge bg-brand-50 text-brand-700">Variável</span></td>
+                  <td class="py-3 text-ink-500">02/12</td>
+                  <td class="valor py-3 text-right font-semibold">- R$ 64,90</td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium">Freela de design</td>
+                  <td class="py-3 text-ink-700">Renda extra</td>
+                  <td class="py-3"><span class="badge bg-emerald-50 text-emerald-700">Receita</span></td>
+                  <td class="py-3 text-ink-500">03/12</td>
+                  <td class="valor py-3 text-right font-semibold text-emerald-600">+ R$ 1.050,00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <footer class="mt-10 text-center text-xs text-ink-500">
+        © 2026 Debitae · Planejamento financeiro pessoal
+      </footer>
+    </main>
+  </div>
+
+  <!-- ========== MENU INFERIOR (celular) ========== -->
+  <nav class="fixed inset-x-0 bottom-0 z-10 flex justify-around border-t border-ink-300/60 bg-white py-2 lg:hidden" aria-label="Menu do celular">
+    <a href="#" class="flex flex-col items-center gap-0.5 px-2 text-xs font-semibold text-brand-600">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10h5v-6h4v6h5V10"/></svg>
+      Início
+    </a>
+    <a href="#transacoes" class="flex flex-col items-center gap-0.5 px-2 text-xs text-ink-500">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"/></svg>
+      Transações
+    </a>
+    <a href="#gastos" class="flex flex-col items-center gap-0.5 px-2 text-xs text-ink-500">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3v-6m-3 6v-1M4 4h16v16H4z"/></svg>
+      Gastos
+    </a>
+    <a href="#metas" class="flex flex-col items-center gap-0.5 px-2 text-xs text-ink-500">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+      Metas
+    </a>
+  </nav>
+
+</body>
+</html>
